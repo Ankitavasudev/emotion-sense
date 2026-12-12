@@ -18,6 +18,8 @@
 
 ---
 
+![emotion-sense demo](docs/demo.png)
+
 ## Why this exists
 
 Most sentiment demos wrap a model you cannot inspect: you send text, you get a label, and there is no way to ask *why*. This one is built the other way around. It is a transparent scoring engine where every number traces back to tokens in your sentence, wrapped in a real FastAPI service with a React dashboard.
